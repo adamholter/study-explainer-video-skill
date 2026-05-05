@@ -1,0 +1,10 @@
+{
+  "name": "study-explainer-video-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source Codex skill for low-cost pet-presented study explainer videos.",
+  "scripts": {
+    "serve": "python3 -m http.server 4173 -d frontend"
+  },
+  "license": "MIT"
+}

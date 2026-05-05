@@ -1,0 +1,17 @@
+{
+  "mode": "low-cost-pet-presenter",
+  "output": "/Users/adamholter/Downloads/deepseek-v4-pet-meme-low-cost.mp4",
+  "duration_sec": 38.531,
+  "image_generation_count": 4,
+  "tts": "fal Gemini TTS via linkedin-video-codex builder",
+  "stt": "fal ElevenLabs Scribe V2 via linkedin-video-codex builder",
+  "stt_alignment": "/tmp/deepseek-v4-pet-meme-video/alignment.json",
+  "ai_video_jobs": 0,
+  "seedance_cost_usd": 0,
+  "programmatic_transitions_cost_usd": 0,
+  "codex_pet_overlay_cost_usd": 0,
+  "external_meme_gif_downloads": 0,
+  "memes_gifs": "Used generated meme-like reaction card and local caption gags; no external GIF provider used.",
+  "estimated_incremental_cost": "TTS/STT only; image generation covered by Codex subscription in Adam setup; no AI video cost.",
+  "pet": "/Users/adamholter/.codex/pets/clawd/spritesheet.png"
+}

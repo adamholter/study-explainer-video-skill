@@ -1,0 +1,3 @@
+display_name: LinkedIn Video Codex
+short_description: Make LinkedIn-ready MP4s from a pasted post with reference-image slides, Seedance animation, TTS, music, and ffmpeg rendering.
+default_prompt: Turn this pasted LinkedIn post into a finished LinkedIn-ready MP4. Use any uploaded images plus the Adam profile asset as references, generate the slides, animate the opening loop and transitions with Seedance 1.0 Lite, generate voiceover, add royalty-free background music, render, and QA the final video.

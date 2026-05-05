@@ -1,0 +1,404 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #151515;
+  background: #f7f4ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding: 14px 28px;
+  border-bottom: 3px solid #151515;
+  background: #fffaf0;
+}
+
+.topbar span {
+  display: block;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+a {
+  color: #151515;
+  font-weight: 700;
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.intro,
+.placement {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 0.9fr);
+  gap: 28px;
+  align-items: stretch;
+  margin: 26px 0 38px;
+}
+
+.kicker {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  color: #a34300;
+}
+
+h1 {
+  font-size: 46px;
+  line-height: 1.02;
+  margin: 0 0 18px;
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: 30px;
+  margin: 0 0 16px;
+  letter-spacing: 0;
+}
+
+h3 {
+  margin: 0 0 8px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.paint-board,
+.placement-board {
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  border: 4px solid #151515;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.paint-board img,
+.placement-board img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.paint-title {
+  font-size: 34px;
+  font-weight: 800;
+  padding: 22px;
+  border-bottom: 4px solid #151515;
+}
+
+.paint-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 44px 18px 26px;
+}
+
+.backpack,
+.compactor,
+.pet {
+  width: 120px;
+  height: 120px;
+  border: 4px solid #151515;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.backpack {
+  background: #ffd827;
+  border-radius: 34px 34px 16px 16px;
+}
+
+.compactor {
+  background: #d9d9d9;
+}
+
+.pet {
+  background: #d7f0ff;
+}
+
+.arrow {
+  font-size: 42px;
+  font-weight: 900;
+}
+
+.paint-caption {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.band,
+.styles,
+.media-proof {
+  padding: 28px 0;
+  border-top: 3px solid #151515;
+}
+
+.asset-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 38px;
+}
+
+.asset-strip img {
+  width: 100%;
+  border: 3px solid #151515;
+  background: #fff;
+  display: block;
+}
+
+.steps,
+.style-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+article {
+  border: 3px solid #151515;
+  background: #fff;
+  padding: 16px;
+}
+
+article span {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 3px solid #151515;
+  background: #ffd827;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+article p {
+  font-size: 15px;
+  margin: 0;
+}
+
+pre {
+  overflow: auto;
+  border: 3px solid #151515;
+  background: #fff;
+  padding: 16px;
+  font-size: 14px;
+}
+
+.box {
+  position: absolute;
+  border: 4px solid #151515;
+  background: rgba(255, 216, 39, 0.28);
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.title-box {
+  left: 2.7%;
+  top: 4%;
+  width: 93%;
+  height: 15%;
+}
+
+.subject-box {
+  left: 40%;
+  top: 31%;
+  width: 25%;
+  height: 40%;
+  background: rgba(120, 190, 255, 0.25);
+}
+
+.avoid-box {
+  right: 3%;
+  top: 22%;
+  width: 29%;
+  height: 58%;
+  background: rgba(255, 80, 80, 0.18);
+}
+
+.pet-box {
+  right: 7%;
+  bottom: 4%;
+  width: 19%;
+  height: 28%;
+  background: rgba(60, 210, 120, 0.28);
+}
+
+.path-line {
+  position: absolute;
+  left: 5%;
+  bottom: 17%;
+  width: 74%;
+  height: 4px;
+  background: #151515;
+}
+
+.media-proof {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 0.75fr);
+  gap: 28px;
+}
+
+video {
+  width: 100%;
+  border: 4px solid #151515;
+  background: #000;
+}
+
+.atlas-frame {
+  max-height: 360px;
+  overflow: auto;
+  border: 4px solid #151515;
+  background:
+    linear-gradient(45deg, #eee 25%, transparent 25%),
+    linear-gradient(-45deg, #eee 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #eee 75%),
+    linear-gradient(-45deg, transparent 75%, #eee 75%);
+  background-size: 28px 28px;
+  background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+}
+
+.atlas-frame img {
+  width: 100%;
+  min-width: 520px;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.path-line::after {
+  content: "";
+  position: absolute;
+  right: -2px;
+  top: -10px;
+  border-left: 24px solid #151515;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  align-items: end;
+  border: 3px solid #151515;
+  background: #fff;
+  padding: 18px;
+}
+
+label {
+  font-weight: 800;
+  display: grid;
+  gap: 6px;
+}
+
+input {
+  border: 3px solid #151515;
+  padding: 10px;
+  font: inherit;
+  background: #fffaf0;
+}
+
+.check {
+  grid-template-columns: auto 1fr;
+  display: flex;
+  align-items: center;
+}
+
+output {
+  font-size: 34px;
+  font-weight: 900;
+}
+
+#breakdown {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 16px;
+}
+
+@media (max-width: 860px) {
+  .topbar,
+  .intro,
+  .placement {
+    display: block;
+  }
+
+  nav {
+    margin-top: 12px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .paint-board,
+  .placement-board {
+    margin-top: 22px;
+    min-height: 320px;
+  }
+
+  .steps,
+  .style-grid,
+  .calculator,
+  .asset-strip,
+  .media-proof {
+    grid-template-columns: 1fr;
+  }
+
+  .paint-title {
+    font-size: 32px;
+  }
+
+  .paint-row {
+    gap: 8px;
+    padding: 38px 8px 24px;
+  }
+
+  .backpack,
+  .compactor,
+  .pet {
+    width: 82px;
+    height: 120px;
+    font-size: 15px;
+  }
+
+  .arrow {
+    font-size: 28px;
+  }
+
+  .paint-caption {
+    font-size: 20px;
+    padding: 0 12px;
+  }
+}

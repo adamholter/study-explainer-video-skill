@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Study Explainer Video Skill</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <strong>Study Explainer Video Skill</strong>
+        <span>Pet-presented explainer videos for Codex</span>
+      </div>
+      <nav aria-label="Page sections">
+        <a href="#workflow">Workflow</a>
+        <a href="#placement">Placement</a>
+        <a href="#cost">Cost</a>
+        <a href="#styles">Styles</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="intro-copy">
+          <p class="kicker">Low-cost mode by default</p>
+          <h1>Generate teaching images, sync narration, and let a Codex pet present the video.</h1>
+          <p>
+            The skill turns topics, notes, papers, or scripts into short study videos. It uses image generation
+            liberally, TTS and STT timestamps for timing, local programmatic transitions, and a user's Codex pet
+            as the on-screen host.
+          </p>
+        </div>
+        <div class="paint-board" aria-label="MS Paint style explainer sketch">
+          <img src="./assets/slides/slide_01.png" alt="Generated MS Paint-style DeepSeek V4 slide" />
+        </div>
+      </section>
+
+      <section class="asset-strip" aria-label="Real generated assets">
+        <img src="./assets/slides/slide_01.png" alt="Backpack slide" />
+        <img src="./assets/slides/slide_02.png" alt="Context compactor slide" />
+        <img src="./assets/slides/slide_03.png" alt="Tool calls slide" />
+        <img src="./assets/slides/slide_04.png" alt="Office supplies slide" />
+      </section>
+
+      <section id="workflow" class="band">
+        <h2>Workflow</h2>
+        <div class="steps">
+          <article>
+            <span>1</span>
+            <h3>Storyboard</h3>
+            <p>Split the script into visual beats with one main idea per image.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Generate</h3>
+            <p>Create frames, cutaways, reaction cards, and meme-like panels with image generation.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Align</h3>
+            <p>Generate narration with TTS, then run STT timestamps for slide and pet timing.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3>Present</h3>
+            <p>Crop the user's pet atlas and place it with authored coordinates and animation states.</p>
+          </article>
+          <article>
+            <span>5</span>
+            <h3>Render</h3>
+            <p>Compose programmatic motion locally, or spend on Seedance transitions in fancy mode.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="placement" class="placement">
+        <div>
+          <h2>Pet Placement Is Authored</h2>
+          <p>
+            Each image gets important boxes, avoid boxes, safe positions, and movement patterns. The pet should
+            react to the content without covering labels, arrows, captions, or the main subject.
+          </p>
+          <pre><code>{
+  "positions": [
+    { "x": 842, "y": 320, "scale": 1.45, "state": "review" }
+  ],
+  "motion": [
+    { "type": "exit-right", "state": "running-right" }
+  ]
+}</code></pre>
+        </div>
+        <div class="placement-board" aria-label="Pet placement coordinate demo">
+          <img src="./assets/slides/slide_03.png" alt="Slide with authored pet placement boxes" />
+          <div class="box title-box">title avoid</div>
+          <div class="box subject-box">checklist avoid</div>
+          <div class="box avoid-box">quote disaster</div>
+          <div class="box pet-box">pet<br /><small>x900 y430</small></div>
+          <div class="path-line"></div>
+        </div>
+      </section>
+
+      <section class="media-proof">
+        <div>
+          <h2>Real Demo Output</h2>
+          <p>
+            This video uses real generated slides, TTS/STT timing, local programmatic transitions, and a Codex pet
+            overlay. The rerendered version uses the placement file rather than a fixed corner overlay.
+          </p>
+          <video controls src="./assets/video/deepseek-v4-pet-meme-precise-placement.mp4"></video>
+        </div>
+        <div>
+          <h2>Pet Atlas</h2>
+          <p>
+            Codex pets are spritesheet atlases. The renderer crops rows such as <code>waving</code>,
+            <code>review</code>, <code>running-right</code>, and <code>failed</code> to animate the presenter.
+          </p>
+          <div class="atlas-frame">
+            <img src="./assets/pet/clawd-spritesheet.png" alt="Clawd Codex pet spritesheet" />
+          </div>
+        </div>
+      </section>
+
+      <section id="cost" class="band">
+        <h2>Cost Calculator</h2>
+        <div class="calculator">
+          <label>Slides <input id="slides" type="number" min="1" value="4" /></label>
+          <label>Seedance unit cost <input id="seedanceUnit" type="number" min="0" step="0.01" value="0.18" /></label>
+          <label>TTS cost <input id="tts" type="number" min="0" step="0.01" value="0.00" /></label>
+          <label>STT cost <input id="stt" type="number" min="0" step="0.01" value="0.00" /></label>
+          <label class="check"><input id="seedance" type="checkbox" /> Fancy Seedance transitions</label>
+          <output id="total">$0.00</output>
+          <p id="breakdown">Low-cost mode: no AI video jobs.</p>
+        </div>
+      </section>
+
+      <section id="styles" class="styles">
+        <h2>Style Files</h2>
+        <div class="style-grid">
+          <article>
+            <h3>MS Paint</h3>
+            <p>Default. White background, jagged lines, flat fills, awkward arrows, crude but readable jokes.</p>
+          </article>
+          <article>
+            <h3>Editorial Ink</h3>
+            <p>Cleaner social-video style with off-white paper, strong ink linework, and sparse accent color.</p>
+          </article>
+          <article>
+            <h3>Local Media Packs</h3>
+            <p>Use local GIFs and meme-like assets where they help. Hosted GIF providers stay optional.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
